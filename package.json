@@ -31,7 +31,7 @@
     "prisma": "7.10.1",
     "slash-up": "^1.4.2",
     "ts-node": "^10.9.2",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.0"
   },
   "packageManager": "pnpm@8.15.9",
   "engines": {
