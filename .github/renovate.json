@@ -1,18 +1,7 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": [
-		":dependencyDashboard",
-		":ignoreModulesAndTests",
-		"group:recommended",
-		"replacements:all",
-		"workarounds:all",
-		"helpers:disableTypesNodeMajor"
-	],
-	"assigneesFromCodeOwners": true,
-	"automerge": true,
-	"automergeType": "pr",
-	"automergeStrategy": "squash",
-	"platformAutomerge": true,
-	"prConcurrentLimit": 10000,
-	"branchConcurrentLimit": 10000
+		"github>buape/renovate-config//.github/renovate.json",
+		"security:only-security-updates"
+	]
 }
